@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>금문도어 · 부산·경남·울산 현관 중문 무료 견적</title>
+<style>
+:root {
+  --bg: #F6F4EF;
+  --surface: #FFFFFF;
+  --ink: #1D1C1A;
+  --muted: #656058;
+  --line: #E4DDD2;
+  --accent: #FF6F0F;
+  --accent-dark: #E05E06;
+  --wood: #7A5C3E;
+  --soft: #EEEAE2;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  line-height: 1.5;
+  word-break: keep-all;
+  padding-bottom: calc(88px + env(safe-area-inset-bottom));
+}
+.wrap {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 0 18px;
+}
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+}
+.brand {
+  font-weight: 800;
+  font-size: 16px;
+  letter-spacing: 0.04em;
+}
+.badge {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent-dark);
+  background: #FFE8D6;
+  padding: 5px 10px;
+  border-radius: 999px;
+}
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 24px 20px;
+  margin-bottom: 14px;
+}
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: 26px;
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+}
+.hero p {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 15px;
+}
+.hero-points {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.pt {
+  background: var(--soft);
+  border-radius: 12px;
+  padding: 10px 8px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+.pt span {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.btn-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 52px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--accent);
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn-main:active { transform: scale(.98); }
+.btn-tel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 16px;
+  border: 1.5px solid var(--ink);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn-tel:active { transform: scale(.98); }
+.cta-row {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+.sticky-cta .cta-row {
+  margin-top: 0;
+}
+.sticky-cta .btn-main,
+.sticky-cta .btn-tel {
+  min-height: 48px;
+  font-size: 15px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 20px 18px;
+  margin-bottom: 14px;
+}
+.card h2 {
+  margin: 0 0 6px;
+  font-size: 19px;
+  letter-spacing: -0.02em;
+}
+.sub {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.model-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.model-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px;
+  background: var(--bg);
+  border-radius: 14px;
+}
+.model-icon {
+  width: 84px;
+  height: 108px;
+  flex-shrink: 0;
+  background: var(--surface);
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.model-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.hero-photo-wrap {
+  margin: 0 0 16px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  aspect-ratio: 4 / 3;
+  background: var(--soft);
+}
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  display: block;
+}
+.model-name {
+  font-size: 15px;
+  font-weight: 700;
+}
+.model-desc {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 2px 0 4px;
+}
+.model-price {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--wood);
+}
+.steps {
+  display: grid;
+  gap: 10px;
+}
+.step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+.step-num {
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.faq-item {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.faq-item:last-child { border-bottom: 0; padding-bottom: 0; }
+.faq-q { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+.faq-a { font-size: 13px; color: var(--muted); }
+
+.notice-box {
+  display: none;
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--soft);
+  font-size: 13px;
+  color: var(--ink);
+}
+.notice-box.show { display: block; }
+
+.footer {
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+  padding: 8px 0 16px;
+}
+.sticky-cta {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid var(--line);
+  padding: 10px 18px calc(10px + env(safe-area-inset-bottom));
+}
+.sticky-inner {
+  max-width: 520px;
+  margin: 0 auto;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top-bar">
+    <div class="brand">금문도어</div>
+    <span class="badge">당근광고 초안</span>
+  </div>
+
+  <section class="hero">
+    <div class="hero-photo-wrap">
+      <img class="hero-photo" src="images/model-3way-basic.jpg" alt="금문도어 기본형 3연동 화이트프레임 아쿠아유리 시공 사진">
+    </div>
+    <h1>우풍·복도 소음 싹,<br>현관 중문 무료 견적 받기</h1>
+    <p><strong>부산 · 경남 · 울산 전지역</strong> 무료 방문 실측 &amp; 맞춤 제작. 30초만 입력하시면 집 현관에 맞는 중문 종류와 예상 견적을 편하게 안내해 드립니다.</p>
+    <div class="hero-points">
+      <div class="pt">당일 시공<span>깔끔 마감</span></div>
+      <div class="pt">무료 실측<span>샘플 지참</span></div>
+      <div class="pt">맞춤 제작<span>컬러·유리</span></div>
+    </div>
+    <a class="btn-main" href="https://docs.google.com/forms/d/e/1FAIpQLSdEPGPSaCmdj-VjdguXCKdPrrqHN1Aewan8tLfhF5B2Y2XvXA/viewform" target="_blank" rel="noopener">30초 무료 상담 신청하기</a>
+    <a class="btn-tel" style="margin-top:8px;" href="tel:16684069">전화 상담 1668-4069</a>
+  </section>
+
+  <section class="card">
+    <h2>인기 중문 라인업</h2>
+    <p class="sub">실제 시공 사진과 시작가 기준이며, 현장 실측 후 정확한 견적을 안내해 드립니다.</p>
+    <div class="model-list">
+      <div class="model-item">
+        <div class="model-icon">
+          <img class="model-photo" src="images/model-3way-basic.jpg" alt="기본형 3연동 화이트프레임 아쿠아유리">
+        </div>
+        <div>
+          <div class="model-name">기본형 설치 · 3연동</div>
+          <div class="model-desc">화이트프레임 + 아쿠아유리<br>브론즈 · 모루 · 투명 · 아쿠아 유리 선택 가능<br>색상 선택 가능</div>
+          <div class="model-price">65만 원~</div>
+        </div>
+      </div>
+      <div class="model-item">
+        <div class="model-icon">
+          <img class="model-photo" src="images/model-onesliding.jpg" alt="원슬라이딩 블랙 프레임 시공 사진">
+        </div>
+        <div>
+          <div class="model-name">원슬라이딩</div>
+          <div class="model-desc">브론즈 · 모루 · 투명 · 아쿠아 유리 선택 가능<br>색상 선택 가능</div>
+          <div class="model-price">95만 원~</div>
+        </div>
+      </div>
+      <div class="model-item">
+        <div class="model-icon">
+          <img class="model-photo" src="images/model-partition.webp" alt="파티션중문 화이트프레임 아쿠아유리 시공 사진">
+        </div>
+        <div>
+          <div class="model-name">파티션중문</div>
+          <div class="model-desc">화이트프레임 + 아쿠아유리<br>브론즈 · 모루 · 투명 · 아쿠아 유리 선택 가능<br>색상 선택 가능</div>
+          <div class="model-price">120만 원~</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>상담부터 시공까지</h2>
+    <div class="steps">
+      <div class="step"><span class="step-num">1</span><span><strong>구글 폼 30초 신청</strong> (지역·모델·희망 시기)</span></div>
+      <div class="step"><span class="step-num">2</span><span><strong>간편 견적 안내</strong> 후 방문 실측 일정 조율</span></div>
+      <div class="step"><span class="step-num">3</span><span><strong>정밀 실측 &amp; 맞춤 제작</strong> (유리·컬러 선택)</span></div>
+      <div class="step"><span class="step-num">4</span><span><strong>당일 깔끔 시공</strong> 및 마무리 점검</span></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>자주 묻는 질문</h2>
+    <div class="faq-item">
+      <div class="faq-q">어느 지역까지 시공하나요?</div>
+      <div class="faq-a">부산 · 경남 · 울산 전지역 방문 실측 및 시공 가능합니다.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">가로폭을 몰라도 신청할 수 있나요?</div>
+      <div class="faq-a">네! 지역과 원하는 스타일만 남겨 주시면 방문 실측 때 정확히 재 드립니다.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">시공하는 데 얼마나 걸리나요?</div>
+      <div class="faq-a">현장 상황에 따라 다르지만 보통 당일 시공으로 마무리됩니다.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">견적 문의만 해도 비용이 드나요?</div>
+      <div class="faq-a">아니요, 상담과 기본 견적 안내는 무료입니다.</div>
+    </div>
+  </section>
+
+  <div class="footer">
+    금문도어 · 부산·경남·울산 전지역 현관 중문 맞춤 시공<br>
+    대표전화 <a href="tel:16684069" style="color:inherit;font-weight:700;text-decoration:none;">1668-4069</a>
+  </div>
+</div>
+
+<div class="sticky-cta">
+  <div class="sticky-inner">
+    <div class="cta-row">
+      <a class="btn-tel" href="tel:16684069">전화 1668-4069</a>
+      <a class="btn-main" href="https://docs.google.com/forms/d/e/1FAIpQLSdEPGPSaCmdj-VjdguXCKdPrrqHN1Aewan8tLfhF5B2Y2XvXA/viewform" target="_blank" rel="noopener">무료 상담 신청</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>
