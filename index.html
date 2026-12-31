@@ -249,6 +249,84 @@ body {
 .faq-q { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
 .faq-a { font-size: 13px; color: var(--muted); }
 
+.case-card {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 14px;
+}
+.case-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.case-title {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.case-price {
+  flex-shrink: 0;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--wood);
+  background: #EFE5D6;
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.case-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.case-badge {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--wood);
+  background: var(--surface);
+  border: 1px solid #E4D5BF;
+  padding: 4px 9px;
+  border-radius: 999px;
+}
+.case-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.case-photo { margin: 0; min-width: 0; }
+.case-photo-frame {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  aspect-ratio: 3 / 4;
+  background: var(--soft);
+}
+.case-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.case-cap {
+  margin-top: 6px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--wood);
+  letter-spacing: 0.04em;
+}
+.case-note {
+  margin: 12px 0 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
 .notice-box {
   display: none;
   margin-top: 12px;
@@ -338,6 +416,36 @@ body {
           <div class="model-price">120만 원~</div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>최근 실제 시공 사례</h2>
+    <p class="sub">금문도어가 직접 시공한 현장을 사진으로 확인해 보세요.</p>
+    <div class="case-card">
+      <div class="case-head">
+        <div class="case-title">경남 거제 동부면 주택</div>
+        <span class="case-price">65만 원</span>
+      </div>
+      <div class="case-badges">
+        <span class="case-badge">기본형 설치 · 3연동</span>
+        <span class="case-badge">화이트 프레임 + 모루유리</span>
+      </div>
+      <div class="case-photos">
+        <figure class="case-photo">
+          <div class="case-photo-frame">
+            <img src="images/case-geoje-closed.jpg" alt="경남 거제 동부면 주택 기본형 3연동 화이트프레임 모루유리 중문 닫힘 시공 사진" loading="lazy">
+          </div>
+          <figcaption class="case-cap">닫힘</figcaption>
+        </figure>
+        <figure class="case-photo">
+          <div class="case-photo-frame">
+            <img src="images/case-geoje-open.jpg" alt="경남 거제 동부면 주택 기본형 3연동 화이트프레임 모루유리 중문 열림 시공 사진" loading="lazy">
+          </div>
+          <figcaption class="case-cap">열림</figcaption>
+        </figure>
+      </div>
+      <p class="case-note">실제 시공 완료 현장입니다. 현장 구조·사이즈·유리/색상 선택에 따라 맞춤 견적을 투명하게 안내해 드립니다.</p>
     </div>
   </section>
 
